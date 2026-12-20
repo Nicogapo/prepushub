@@ -1,0 +1,13 @@
+name = "DurabilityDisplay"
+filename = "duradisplay-1.21.1-Fabric-2.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hjotWeH6/versions/lze28iaE/duradisplay-1.21.1-Fabric-2.1.1.jar"
+hash-format = "sha512"
+hash = "da4ce05ca55e803e18da7a67f0ab1bc1dacaecb34d27711cc43d725affe4376965350849f71e778822db9e4d35e189c1fc044602478bf0ad8b769a21168b7eb1"
+
+[update]
+[update.modrinth]
+mod-id = "hjotWeH6"
+version = "lze28iaE"
