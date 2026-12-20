@@ -1,12 +1,12 @@
 name = "Prepus Hub"
 author = "Nico"
-version = "1.0.0"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2aec6e758d504f8a6cc39ddc27d6120588cbaa0a4c8f735da570e56df6699de7"
+hash = "dfd1e9397507a299e81e048d770b6f5dd6fb2ea01f6bbce1ca7bea33036d9f22"
 
 [versions]
 fabric = "0.20.1"
