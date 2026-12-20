@@ -1,0 +1,13 @@
+name = "Auto Reconnect Reforged"
+filename = "autoreconnectrf-fabric-2.0.1+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PRy8Khga/versions/T7LDMNCd/autoreconnectrf-fabric-2.0.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "c3f2b6ece4cc1b93810e451f398ac61bc317600ba4d40c728b03f093263cadbb0148377bed8f3a5085c166e4360f064ef6b6118bb4abcfd650e49a3d90730dac"
+
+[update]
+[update.modrinth]
+mod-id = "PRy8Khga"
+version = "T7LDMNCd"

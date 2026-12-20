@@ -1,0 +1,6 @@
+{
+  "options": {
+    "delays": [8.0, 5.0],
+    "infinite": true
+  }
+}
